@@ -81,11 +81,10 @@ Uranus wind profile.
 Machine learning and photogrammetry on Cassini images of Saturn's moon Rhea, starting with
 crater and fault features around Obatala crater.
 
-### 📊 GitHub stats
+### 📊 Languages on my GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=divyanshubhatiwal&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshubhatiwal&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshubhatiwal&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
 ### 🏆 Education & achievements
