@@ -69,11 +69,30 @@ My site, with an AI "ask my portfolio" chat, a job-description matcher and Playw
 **[T20 Score Predictor](https://github.com/divyanshubhatiwal/t20-score-predictor)**  
 Predicts an innings total mid-match and compares Linear Regression with Random Forest. *Python, scikit-learn, Streamlit*
 
-### 🏆 Highlights
+### 🔬 Research
 
-- 🎓 CGPA **8.83 / 10** at SRM IST
+**Deep learning for faint cloud detection on Uranus** · *manuscript in preparation*  
+A benchmark of 610 Keck NIRC2 H-band frames across four stacking depths. A single-frame U-Net
+(F1 0.50) matches a classical detector run on the full stack (F1 0.51), and the gains are largest
+on faint clouds at S/N 5 to 10. 272 cloud tracks, linked with no wind input, match the published
+Uranus wind profile.
+
+**RHEA-TECTON** · *final-year major project, with Palak Gautam*  
+Machine learning and photogrammetry on Cassini images of Saturn's moon Rhea, starting with
+crater and fault features around Obatala crater.
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=divyanshubhatiwal&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshubhatiwal&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+
+### 🏆 Education & achievements
+
+- 🎓 B.Tech CSE (AI & ML), SRM Institute of Science and Technology, Delhi-NCR (2023 to 2027) · CGPA **8.83 / 10**
 - 🛰️ Smart India Hackathon 2026 with Team QUARKS: an AI-powered mine safety and rescue drone
-- 📜 Fullstack Developer (Python), CraftEdge Academy · Introduction to AI, IBM / Coursera · Infosys Springboard (Data Science, NLP) · HackerRank Java and Python
+- 📜 Fullstack Developer (Python), CraftEdge Academy · Introduction to AI, IBM / Coursera · Infosys Springboard (Data Science, Data Analysis with Pandas, Data Mining, NLP) · HackerRank Java and Python
 
 ### 📫 Reach me
 
